@@ -1,0 +1,127 @@
+{
+  "hero": {
+    "title1": "Transform Your Business with",
+    "title2_part1": "Link",
+    "title2_part2": "DevPortal",
+    "line1": "We Build Modern Websites",
+    "line2": "Boost Your Online Presence",
+    "line3": "Crafted with Passion and Precision",
+    "description": "We craft modern and scalable websites tailored to business needs. Grow your online presence with clarity, creativity, and performance.",
+    "button": "Get Started",
+    "imageAlt": "Hero Illustration"
+  },
+  "nav": {
+    "Home": "Home",
+    "Solutions": "Solutions",
+    "Showcase": "Portfolio",
+    "Team": "Team",
+    "Connect": "Contact"
+  },
+  "Close": "Close",
+  "about": {
+    "title": "About <1>LinkDev</1>Portal",
+    "founded": "Founded:",
+    "location": "Location:",
+    "foundedValue": "2025",
+    "locationValue": "Tunisia",
+    "mission": {
+      "title": "Mission:",
+      "text": "Helping businesses stand out online with custom, high-impact websites that turn visitors into clients. Our team blends creativity, strategy, and modern technology to deliver results that grow brands and boost success."
+    },
+    "solo": "As a focused team, we offer direct communication and personalized service — no agencies or middlemen. Explore our portfolio to see real project results with clear descriptions and live demos. Ready to launch your next big idea? Let’s create something extraordinary together.",
+    "contact": "<0>Contact us</0> today or view our work to see how <1>LinkDevPortal</1> can elevate your online presence!"
+  },
+  "services": {
+    "title": "Our Web Services & Starting Prices",
+    "description": "We build modern websites and web apps tailored to your needs, including academic projects.",
+    "button": "Get Started",
+    "exclusive": "Exclusive Offer",
+    "servicesList": {
+      "portfolio": {
+        "name": "Portfolio Website",
+        "description": "Showcase your work online with a sleek portfolio.",
+        "features": ["Responsive Design", "SEO Optimized", "1-3 Pages", "Contact Form"]
+      },
+      "landing": {
+        "name": "Landing Page / Showcase",
+        "description": "Single-page sites to promote products, apps, or events.",
+        "features": ["Fast Load Time", "Modern UI", "Lead Capture Form", "Responsive"]
+      },
+      "pfe": {
+        "name": "PFE Assist App",
+        "description": "Custom web apps for academic PFE/PFA projects.",
+        "features": ["Custom Features", "Interactive UI", "High Performance", "Responsive Design"]
+      },
+      "ecommerce": {
+        "name": "E-commerce Website",
+        "description": "Full-featured online store built with MERN stack.",
+        "features": ["Product Catalog", "Shopping Cart", "Payment Integration", "Admin Dashboard"]
+      }
+    }
+  },
+  "gallery": {
+    "text1": "Our",
+    "text2": "Gallery"
+  },
+  "infoPopup": {
+    "title1": "Why Choose",
+    "title2": "LinkDevPortal",
+    "description": "We are a dedicated team focused on creating modern, high-performance, and scalable web solutions. Our goal is to turn ideas into impactful digital experiences.",
+    "learnMore": "Learn More",
+    "popup": {
+      "title": "Why Choose Us?",
+      "point1": "Fast, responsive, and reliable websites",
+      "point2": "Modern, user-friendly design",
+      "point3": "Personalized service and support",
+      "cta": "💡 Have a project in mind? Let’s collaborate! Fill out the form or reach out using the contact details below."
+    },
+    "location": "Location:",
+    "phone": "Phone:",
+    "email": "Email:",
+    "fillForm": "Fill the Contact Form"
+  },
+  "contact": {
+    "title": "Don’t Hesitate to Contact Us!",
+    "name": "Your Name",
+    "email": "Your Email",
+    "selectService": "Select your service",
+    "service1": "Portfolio Website",
+    "service2": "Landing Page / Showcase",
+    "service3": "Single Page App",
+    "service4": "E-commerce Website",
+    "service5": "Other",
+    "budget": "Your Budget",
+    "message": "Your Message",
+    "button": "Request a Quote",
+    "alertService": "⚠️ Please select a service before submitting.",
+    "success": "✅ Message sent! We'll get back to you soon.",
+    "error": "❌ Something went wrong. Please try again."
+  },
+  "testimonials": {
+    "text": "What Clients Say"
+  },
+  "footer": {
+    "brandDescription": "Crafting modern websites and web apps for small businesses 🚀",
+    "copyright": "All rights reserved",
+    "socials": {
+      "facebook": "Facebook",
+      "instagram": "Instagram",
+      "whatsapp": "WhatsApp",
+      "email": "Email"
+    }
+  },
+  "carousel": {
+    "slides": {
+      "1": "We use technology to build and inspire growth.",
+      "2": "Powered by React, Tailwind, and SEO-driven design — built to perform and scale.",
+      "3": "Innovation goes beyond tools — it empowers ideas.",
+      "4": "Every pixel and line of code crafted for seamless digital experiences.",
+      "5": "From concept to deployment — transforming visions into modern web realities.",
+      "6": "Where design meets functionality — creativity and performance in harmony."
+    },
+    "buttons": {
+      "gallery": "Gallery",
+      "contact": "Contact Us"
+    }
+  }
+}

@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <!-- 🔹 Viewport -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- 🔹 Title -->
+    <title>LinkDevPortal – Modern Web Service Portal</title>
+
+    <!-- 🔹 Meta description (SEO) -->
+    <meta name="description" content="LinkDevPortal – Modern web service portal for developers, offering innovative LDP solutions and seamless web experiences.">
+
+    <!-- 🔹 Open Graph (Facebook, LinkedIn) -->
+    <meta property="og:title" content="LinkDevPortal – Modern Web Service Portal">
+    <meta property="og:description" content="Offering innovative LDP solutions for developers and businesses.">
+    <meta property="og:image" content="/rmbg.png">
+    <meta property="og:url" content="https://yourdomain.com">
+    <meta property="og:type" content="website">
+
+    <!-- 🔹 Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="LinkDevPortal – Modern Web Service Portal">
+    <meta name="twitter:description" content="Offering innovative LDP solutions for developers and businesses.">
+    <meta name="twitter:image" content="/rmbg.png">
+
+    <!-- 🔹 Favicon -->
+    <link rel="icon" type="image/png" href="/rmbg.png" />
+
+    <!-- 🔹 External Fonts & Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- 🔹 Loader & Styles -->
+    <style>
+      #static-loader {
+        position: fixed;
+        inset: 0;
+        background: #f5f8ff;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        font-family: "Poppins", sans-serif;
+        z-index: 9999;
+      }
+
+      .loader-ring {
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        background: conic-gradient(#007bff 0%, #00cfff 50%, #007bff 100%);
+        animation: spin 1s linear infinite;
+      }
+
+      @keyframes spin {
+        to {
+          transform: rotate(360deg);
+        }
+      }
+
+      .loader-text {
+        margin-top: 16px;
+        color: #1b1f3b;
+        font-size: 0.875rem;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- 🔹 React root -->
+    <div id="root"></div>
+
+    <!-- 🔹 Static loader -->
+    <div id="static-loader">
+      <div class="loader-ring"></div>
+      <p class="loader-text">Initializing interface...</p>
+    </div>
+
+    <!-- 🔹 Hide loader after page load -->
+    <script>
+      window.addEventListener("load", () => {
+        const el = document.getElementById("static-loader");
+        if (el) el.style.opacity = "0";
+        setTimeout(() => el && el.remove(), 300);
+      });
+    </script>
+
+    <!-- 🔹 React app entry -->
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

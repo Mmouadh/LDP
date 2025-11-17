@@ -1,0 +1,91 @@
+/* Reset & center app */
+#root {
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* Global defaults — normal behavior */
+html, body {
+  cursor: default;
+  user-select: none; /* ❌ disable text selection globally */
+  -webkit-tap-highlight-color: transparent; /* remove blue highlight on mobile tap */
+}
+
+/* Clickable elements show pointer */
+button,
+option,
+select,
+a,
+[role="button"],
+label,
+[onclick],
+.clickable {
+  cursor: pointer;
+  user-select: none; /* prevent selection on buttons/links */
+}
+
+/* Inputs, selects, and textareas show text cursor and allow selection */
+input,
+textarea,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  cursor: text;
+  user-select: text; /* only allow selection for text elements */
+}
+
+/* Remove caret from non-inputs */
+[contenteditable="false"],
+*:not(input):not(textarea):not(select) {
+  caret-color: transparent;
+}
+
+/* Logo + extras */
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+@keyframes shine {
+  0% {
+    background-position: 100%;
+  }
+  100% {
+    background-position: -100%;
+  }
+}

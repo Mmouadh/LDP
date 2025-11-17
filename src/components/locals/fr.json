@@ -1,0 +1,125 @@
+{
+  "hero": {
+    "title1": "Transformez Votre Business avec",
+    "line1": "Création de sites web modernes",
+    "line2": "Boostez votre présence en ligne",
+    "line3": "Conçu avec passion et précision",
+    "description": "Nous concevons des sites web modernes et évolutifs adaptés aux besoins de votre business. Développez votre présence en ligne avec clarté, créativité et performance.",
+    "button": "Commencer",
+    "imageAlt": "Illustration de la section d’accueil"
+  },
+  "nav": {
+    "Home": "Accueil",
+    "Solutions": "Solutions",
+    "Showcase": "Portfolio",
+    "Team": "Équipe",
+    "Connect": "Contact"
+  },
+  "Close": "Fermer",
+  "about": {
+    "title": "À propos de <1>LinkDev</1>Portal",
+    "founded": "Fondé :",
+    "location": "Emplacement :",
+    "foundedValue": "2025",
+    "locationValue": "Tunisie",
+    "mission": {
+      "title": "Mission :",
+      "text": "Aider les entreprises ambitieuses à se démarquer en ligne grâce à des sites web personnalisés et percutants qui convertissent les visiteurs en clients. Notre approche combine créativité, stratégie et technologie moderne pour développer votre marque et renforcer votre succès."
+    },
+    "solo": "En tant qu’équipe indépendante, nous offrons une approche personnalisée et une communication directe — sans agences ni intermédiaires. Explorez notre portfolio pour découvrir des projets réels, chacun avec une description claire et une démo en ligne. Prêt à lancer votre prochaine grande idée ? Construisons quelque chose d’incroyable ensemble.",
+    "contact": "<0>Contactez-nous</0> dès aujourd’hui ou consultez nos réalisations pour voir comment <1>LinkDevPortal</1> peut améliorer votre présence en ligne !"
+  },
+  "services": {
+    "title": "Nos services web & prix de départ",
+    "description": "Nous créons des sites web et applications web modernes adaptés aux besoins de votre business, y compris pour les projets académiques.",
+    "button": "Commencer",
+    "exclusive": "Offre Exclusive",
+    "servicesList": {
+      "portfolio": {
+        "name": "Site Portfolio",
+        "description": "Présentez votre travail en ligne avec un portfolio élégant.",
+        "features": ["Design Responsive", "Optimisé SEO", "1-3 Pages", "Formulaire de contact"]
+      },
+      "landing": {
+        "name": "Landing Page / Vitrine",
+        "description": "Site d'une seule page pour promouvoir produits, applications ou événements.",
+        "features": ["Chargement rapide", "UI moderne", "Formulaire de capture de leads", "Responsive"]
+      },
+      "pfe": {
+        "name": "PFE Assist App",
+        "description": "Applications web personnalisées pour projets académiques PFE/PFA.",
+        "features": ["Fonctionnalités personnalisées", "UI interactive", "Haute performance", "Design Responsive"]
+      },
+      "ecommerce": {
+        "name": "Site E-commerce",
+        "description": "Boutique en ligne complète avec stack MERN.",
+        "features": ["Catalogue produits", "Panier d'achat", "Intégration paiement", "Dashboard Admin"]
+      }
+    }
+  },
+  "gallery": {
+    "text1": "Nos",
+    "text2": "Galerie"
+  },
+  "infoPopup": {
+    "title1": "Pourquoi choisir",
+    "title2": "LinkDevPortal",
+    "description": "Nous sommes une équipe passionnée dédiée à la création de sites web modernes, performants et évolutifs. Notre objectif est de transformer vos idées en expériences digitales percutantes.",
+    "learnMore": "En savoir plus",
+    "popup": {
+      "title": "Pourquoi nous choisir ?",
+      "point1": "Sites rapides, réactifs et fiables",
+      "point2": "Design moderne et convivial",
+      "point3": "Service et accompagnement personnalisés",
+      "cta": "💡 Vous avez un projet en tête ? Collaborons ensemble ! Remplissez le formulaire ou contactez-nous via les coordonnées ci-dessous."
+    },
+    "location": "Localisation :",
+    "phone": "Téléphone :",
+    "email": "E-mail :",
+    "fillForm": "Remplir le formulaire de contact"
+  },
+  "contact": {
+    "title": "N’hésitez pas à nous contacter !",
+    "name": "Votre nom",
+    "email": "Votre e-mail",
+    "selectService": "Sélectionnez votre service",
+    "service1": "Site Portfolio",
+    "service2": "Page d’accueil / Vitrine",
+    "service3": "Application monopage (SPA)",
+    "service4": "Site E-commerce",
+    "service5": "Autre",
+    "budget": "Votre budget",
+    "message": "Votre message",
+    "button": "Demander un devis",
+    "alertService": "⚠️ Veuillez sélectionner un service avant d’envoyer.",
+    "success": "✅ Message envoyé ! Nous vous répondrons bientôt.",
+    "error": "❌ Une erreur s’est produite. Veuillez réessayer."
+  },
+  "testimonials": {
+    "text": "Ce que disent nos clients"
+  },
+  "footer": {
+    "brandDescription": "Création de sites web et applications modernes pour les petites entreprises 🚀",
+    "copyright": "Tous droits réservés",
+    "socials": {
+      "facebook": "Facebook",
+      "instagram": "Instagram",
+      "whatsapp": "WhatsApp",
+      "email": "Email"
+    }
+  },
+  "carousel": {
+    "slides": {
+      "1": "Nous utilisons la technologie pour inspirer innovation et croissance.",
+      "2": "Propulsé par React, Tailwind et un design optimisé SEO — conçu pour performer et évoluer.",
+      "3": "L'innovation, ce n'est pas juste créer des outils, c'est donner vie aux idées.",
+      "4": "Chaque pixel et chaque ligne de code sont pensés pour créer des expériences numériques fluides.",
+      "5": "Du concept au déploiement — transformer les visions en réalités web modernes.",
+      "6": "Le design rencontre la fonctionnalité — créativité et performance main dans la main."
+    },
+    "buttons": {
+      "gallery": "Galerie",
+      "contact": "Contactez-nous"
+    }
+  }
+}
